@@ -11,22 +11,31 @@ Yesterday, I was on campus doing work while the weather was an 'evolvoing situat
 
 At about 11:30am, I jumping in my truck to go see what Calleguas Creek was doing along Lewis Road.  When I arrived to campus, it was 3-4 feet below the levee top.
 
-This video looking northward from the University Dreive bridge shows the creek at the top of the levee.
+This video looking northward from the University Drive bridge shows the creek at the top of the levee.
 
 <video width="480" height="320" controls="controls">
-  <source src="/assets/media/video-leveelevel.mov" type="video/mov">
+  <source src="/assets/media/video-leveelevel.mp4" type="video/mp4">
 </video>
 
-<!--
-SYNTAX FOR IMAGES
-* use services to create JPG and to create thumbnail that is 720px wide
+Looking southward, things look similar until you notice that the creek is actually overflowing the west, campus-side levee.  A bit further down you can see a dramatic breach of the levee.
 
-[![ALT-TEXT](/assets/images/filename-thumbnail.jpg)](/assets/images/filename.jpg)
+<video width="480" height="320" controls="controls">
+  <source src="/assets/media/video-breach.mp4" type="video/mp4">
+</video>
 
-LIQUID APPROACH
-<!-- Recommended Liquid Filter Approach -->
-![Alt]({{ '/assets/img/photo.jpg' | relative_url }})
--->
+The water flows from the creek into the field of solar panels.  The flood plain is earning its name this week.  As the water seeks its level it fills up the A3 parking lot ...
+
+<video width="480" height="320" controls="controls">
+  <source src="/assets/media/video-parkinglot.mp4" type="video/mp4">
+</video>
+
+... surges across University drive at a low point in the road and starts to fill the north ball field.
+
+<video width="480" height="320" controls="controls">
+  <source src="/assets/media/video-northfield.mp4" type="video/mp4">
+</video>
+
+
 
 <!--
 SYNTAX FOR VIDEO
