@@ -35,7 +35,7 @@ The water flows from the creek into the field of solar panels.  The flood plain 
   <source src="/assets/media/video-northfield.m4v" type="video/mp4">
 </video>
 
-I had to cross that water that was flowing across University drive.  It was deep enough then and getting deeper.  It's no wonder University Drive was closed.
+I had to cross that water that was flowing across University drive.  It was deep enough then and getting deeper.  It's no wonder University Drive was closed soon after.
 
 There will be lots of cleaning up to do on campus later this week.
 
