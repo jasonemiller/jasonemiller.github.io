@@ -14,25 +14,28 @@ At about 11:30am, I jumping in my truck to go see what Calleguas Creek was doing
 This video looking northward from the University Drive bridge shows the creek at the top of the levee.
 
 <video width="480" height="320" controls="controls">
-  <source src="/assets/media/video-leveelevel.mov" type="video/mov">
+  <source src="/assets/media/video-leveelevel.mp4" type="video/mp4">
 </video>
 
 Looking southward, things look similar until you notice that the creek is actually overflowing the west, campus-side levee.  A bit further down you can see a dramatic breach of the levee.
 
 <video width="480" height="320" controls="controls">
-  <source src="/assets/media/video-breach.mov" type="video/mov">
+  <source src="/assets/media/video-breach.mp4" type="video/mp4">
 </video>
 
-<!--
-SYNTAX FOR IMAGES
-* use services to create JPG and to create thumbnail that is 720px wide
+The water flows from the creek into the field of solar panels.  The flood plain is earning its name this week.  As the water seeks its level it fills up the A3 parking lot ...
 
-[![ALT-TEXT](/assets/images/filename-thumbnail.jpg)](/assets/images/filename.jpg)
+<video width="480" height="320" controls="controls">
+  <source src="/assets/media/video-parkinglot.mp4" type="video/mp4">
+</video>
 
-LIQUID APPROACH
-<!-- Recommended Liquid Filter Approach -->
-![Alt]({{ '/assets/img/photo.jpg' | relative_url }})
--->
+... surges across University drive at a low point in the road and starts to fill the north ball field.
+
+<video width="480" height="320" controls="controls">
+  <source src="/assets/media/video-northfield.mp4" type="video/mp4">
+</video>
+
+
 
 <!--
 SYNTAX FOR VIDEO
