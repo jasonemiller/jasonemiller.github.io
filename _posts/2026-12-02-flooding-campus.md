@@ -7,7 +7,7 @@ date: 2026-12-02
 tags: university
 ---
 
-Yesterday, I was on campus doing work while the weather was an 'evolvoing situation'.  I managed to capture some of that evolution that trew the campus into 'restricted operations' for a second day and forces people to shelter in place for 24+ hours.  I'm sharing some videos of what I saw.
+Yesterday, I was on campus doing work while the weather was an 'evolvoing situation'.  I managed to capture some of that evolution that threw the campus into 'restricted operations' for a second day and forced people to shelter in place for 24+ hours.  I'm sharing some videos of what I saw.
 
 At about 11:30am, I jumping in my truck to go see what Calleguas Creek was doing along Lewis Road.  When I arrived to campus, it was 3-4 feet below the levee top.
 
@@ -35,7 +35,9 @@ The water flows from the creek into the field of solar panels.  The flood plain 
   <source src="/assets/media/video-northfield.m4v" type="video/mp4">
 </video>
 
+I had to cross that water that was flowing across University drive.  It was deep enough then and getting deeper.  It's no wonder University Drive was closed.
 
+There will be lots of cleaning up to do on campus later this week.
 
 <!--
 SYNTAX FOR VIDEO
