@@ -1,10 +1,10 @@
 ---
-title: Modifying tagging and posting in Jekyll
+title: Aerial video of the flooding campus, 2 December 2026
 author: Jason
 layout: post
 blogs: work
-date: 2026-11-08
-tags: jekyll
+date: 2026-12-03
+tags: university
 ---
 
 On December 2, the day after the regional flash floods, Dr. Sean Anderson put a drone into the air and grabbed some video of the campus and adjacent spaces.  I'm sharing them here because they're cool and more people should see them.
@@ -41,7 +41,9 @@ SYNTAX FOR IMAGES
 [![ALT-TEXT](/assets/images/filename-thumbnail.jpg)](/assets/images/filename.jpg)
 
 LIQUID APPROACH
-<!-- Recommended Liquid Filter Approach -->
+
+Recommended Liquid Filter Approach
+
 ![Alt]({{ '/assets/img/photo.jpg' | relative_url }})
 -->
 
