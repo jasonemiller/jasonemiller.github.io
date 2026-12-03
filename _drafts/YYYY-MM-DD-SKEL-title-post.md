@@ -24,12 +24,16 @@ LIQUID APPROACH
 SYNTAX FOR VIDEO
 * convert MOV to mp4 using VLC
 
-<video width="480" height="320" controls="controls">
+<video width="480" height="320" controls="controls" poster="/asseets/images/filename.m4v.png">
   <source src="/assets/media/filename.m4v" type="video/mp4">
 </video>
 
 get poster frame using macOS utility
 qlmanage -t -s 1920 -o . input.m4v
 Here '-s 1920' where 1920 is the width of the video.
+
+* youtube videos; get video ID from YouTube and put this in MD document post
+
+{% include youtube.html id="dQw4w9WgXcQ" %}
 
 -->
